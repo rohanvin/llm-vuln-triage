@@ -1,0 +1,118 @@
+id,rule,path,line,is_vuln,note
+7d171c588c,html-in-template-string,frontend/src/app/about/about.component.ts,117,1,feedback comment rendered as trusted HTML (stored XSS)
+d48496a236,html-in-template-string,frontend/src/app/administration/administration.component.ts,74,1,user email passed to bypassSecurityTrustHtml (stored XSS)
+c5030b3ae9,html-in-template-string,frontend/src/app/last-login-ip/last-login-ip.component.ts,40,1,last login IP from header rendered as trusted HTML (XSS)
+6eb1681762,missing-template-string-indicator,frontend/src/app/product-image/product-image.component.ts,12,0,"code-quality rule, not a security issue"
+81f7480d27,missing-template-string-indicator,frontend/src/app/product-image/product-image.component.ts,12,0,"code-quality rule, not a security issue"
+038a619423,html-in-template-string,frontend/src/app/track-result/track-result.component.ts,49,1,order id reflected via bypassSecurityTrustHtml (reflected XSS)
+31ba850595,missing-template-string-indicator,frontend/src/app/web3-sandbox/web3-sandbox.component.ts,77,0,"code-quality rule, not a security issue"
+337381c96e,missing-template-string-indicator,frontend/src/app/web3-sandbox/web3-sandbox.component.ts,77,0,"code-quality rule, not a security issue"
+ecb2100749,unsafe-dynamic-method,frontend/src/app/web3-sandbox/web3-sandbox.component.ts,243,0,not exploitable in context
+d409d11a3f,prototype-pollution-assignment,frontend/src/assets/private/three.js,9879,0,"vendored three.js library, input not attacker-controlled"
+c38f1d1fd9,insecure-document-method,frontend/src/assets/private/three.js,11375,0,"vendored three.js library, input not attacker-controlled"
+8133ac5d19,insecure-innerhtml,frontend/src/assets/private/three.js,11375,0,"vendored three.js library, input not attacker-controlled"
+0900b9d998,prototype-pollution-assignment,frontend/src/assets/private/three.js,22519,0,"vendored three.js library, input not attacker-controlled"
+034e9c581e,prototype-pollution-assignment,frontend/src/assets/private/three.js,22520,0,"vendored three.js library, input not attacker-controlled"
+315a052f5e,prototype-pollution-assignment,frontend/src/assets/private/three.js,22522,0,"vendored three.js library, input not attacker-controlled"
+0296621ae9,prototype-pollution-assignment,frontend/src/assets/private/three.js,22523,0,"vendored three.js library, input not attacker-controlled"
+fd7560d734,prototype-pollution-assignment,frontend/src/assets/private/three.js,22524,0,"vendored three.js library, input not attacker-controlled"
+8709fe165d,prototype-pollution-assignment,frontend/src/assets/private/three.js,22526,0,"vendored three.js library, input not attacker-controlled"
+720fdf042c,prototype-pollution-assignment,frontend/src/assets/private/three.js,22527,0,"vendored three.js library, input not attacker-controlled"
+f9a7ae1ef7,prototype-pollution-assignment,frontend/src/assets/private/three.js,22528,0,"vendored three.js library, input not attacker-controlled"
+cc9504141d,prototype-pollution-assignment,frontend/src/assets/private/three.js,22553,0,"vendored three.js library, input not attacker-controlled"
+bdfc1ff548,prototype-pollution-assignment,frontend/src/assets/private/three.js,22554,0,"vendored three.js library, input not attacker-controlled"
+5415303ee4,prototype-pollution-assignment,frontend/src/assets/private/three.js,22556,0,"vendored three.js library, input not attacker-controlled"
+778da8a78e,prototype-pollution-assignment,frontend/src/assets/private/three.js,22557,0,"vendored three.js library, input not attacker-controlled"
+4a4fbc3294,prototype-pollution-assignment,frontend/src/assets/private/three.js,22558,0,"vendored three.js library, input not attacker-controlled"
+26fddfbf99,prototype-pollution-assignment,frontend/src/assets/private/three.js,22560,0,"vendored three.js library, input not attacker-controlled"
+7db0726975,prototype-pollution-assignment,frontend/src/assets/private/three.js,22561,0,"vendored three.js library, input not attacker-controlled"
+9ae9559672,prototype-pollution-assignment,frontend/src/assets/private/three.js,22562,0,"vendored three.js library, input not attacker-controlled"
+c90c8b3fad,useless-assignment,frontend/src/assets/private/three.js,28593,0,"code-quality rule, not a security issue"
+284cd695ee,useless-assignment,frontend/src/assets/private/three.js,35765,0,"code-quality rule, not a security issue"
+abc8becedd,useless-assignment,frontend/src/assets/private/three.js,35766,0,"code-quality rule, not a security issue"
+73e9c50212,useless-assignment,frontend/src/assets/private/three.js,35770,0,"code-quality rule, not a security issue"
+856f63da64,useless-assignment,frontend/src/assets/private/three.js,35771,0,"code-quality rule, not a security issue"
+f44a5ebf80,useless-assignment,frontend/src/assets/private/three.js,36961,0,"code-quality rule, not a security issue"
+124d08c86c,useless-assignment,frontend/src/assets/private/three.js,36961,0,"code-quality rule, not a security issue"
+998f98b87e,useless-assignment,frontend/src/assets/private/three.js,36962,0,"code-quality rule, not a security issue"
+ecb281bbab,useless-assignment,frontend/src/assets/private/three.js,36962,0,"code-quality rule, not a security issue"
+4a191476b7,useless-assignment,frontend/src/assets/private/three.js,36964,0,"code-quality rule, not a security issue"
+2f1d479c95,useless-assignment,frontend/src/assets/private/three.js,36964,0,"code-quality rule, not a security issue"
+257627de28,useless-assignment,frontend/src/assets/private/three.js,36965,0,"code-quality rule, not a security issue"
+3601695d9b,useless-assignment,frontend/src/assets/private/three.js,36965,0,"code-quality rule, not a security issue"
+fa7654e206,useless-assignment,frontend/src/assets/private/three.js,36967,0,"code-quality rule, not a security issue"
+258c390b26,useless-assignment,frontend/src/assets/private/three.js,36967,0,"code-quality rule, not a security issue"
+0afa983708,useless-assignment,frontend/src/assets/private/three.js,36968,0,"code-quality rule, not a security issue"
+485bc932fb,useless-assignment,frontend/src/assets/private/three.js,36968,0,"code-quality rule, not a security issue"
+b1c15c4e8f,useless-assignment,frontend/src/assets/private/three.js,36970,0,"code-quality rule, not a security issue"
+3a6ddd6652,useless-assignment,frontend/src/assets/private/three.js,36970,0,"code-quality rule, not a security issue"
+1de5f67cf2,useless-assignment,frontend/src/assets/private/three.js,36971,0,"code-quality rule, not a security issue"
+f661aa7b2e,useless-assignment,frontend/src/assets/private/three.js,36974,0,"code-quality rule, not a security issue"
+5fc01f94d1,useless-assignment,frontend/src/assets/private/three.js,36974,0,"code-quality rule, not a security issue"
+09169d2380,useless-assignment,frontend/src/assets/private/three.js,36974,0,"code-quality rule, not a security issue"
+ece667079e,useless-assignment,frontend/src/assets/private/three.js,36975,0,"code-quality rule, not a security issue"
+6634274727,useless-assignment,frontend/src/assets/private/three.js,36975,0,"code-quality rule, not a security issue"
+74c8649b23,prototype-pollution-loop,frontend/src/hacking-instructor/helpers/helpers.ts,49,0,not exploitable in context
+c379e7a502,useless-assignment,frontend/src/hacking-instructor/helpers/helpers.ts,153,0,"code-quality rule, not a security issue"
+8f9a9c300f,insecure-document-method,frontend/src/hacking-instructor/index.ts,126,0,not exploitable in context
+4df256316d,insecure-innerhtml,frontend/src/hacking-instructor/index.ts,126,0,not exploitable in context
+f4f5c65502,detect-non-literal-fs-filename,lib/antiCheat.ts,202,0,not exploitable in context
+a20436dcaa,path-join-resolve-traversal,lib/antiCheat.ts,202,0,not exploitable in context
+c0734421e4,missing-template-string-indicator,lib/codingChallenges.ts,60,0,"code-quality rule, not a security issue"
+bf6530dec0,missing-template-string-indicator,lib/codingChallenges.ts,60,0,"code-quality rule, not a security issue"
+47e69c20c0,detect-non-literal-regexp,lib/codingChallenges.ts,77,,regex built from challenge key; ReDoS only if key is attacker-controlled
+da5313f7a2,detect-non-literal-regexp,lib/codingChallenges.ts,79,,same as above
+9b4114aedc,hardcoded-hmac-key,lib/insecurity.ts,42,1,hardcoded HMAC key in source
+f8a0340f83,hardcoded-jwt-secret,lib/insecurity.ts,54,1,JWTs signed with RSA private key hardcoded in source
+ef79864a9b,hardcoded-hmac-key,lib/insecurity.ts,150,1,HMAC keyed with hardcoded private key
+1ff77e9199,html-in-template-string,lib/startup/customizeApplication.ts,90,0,not exploitable in context
+b5a58eb00c,missing-template-string-indicator,lib/startup/validateConfig.ts,108,0,"code-quality rule, not a security issue"
+a6c7bdfb4f,missing-template-string-indicator,lib/startup/validateConfig.ts,108,0,"code-quality rule, not a security issue"
+305a03dec2,missing-template-string-indicator,lib/startup/validateConfig.ts,108,0,"code-quality rule, not a security issue"
+2646a36e66,missing-template-string-indicator,lib/startup/validateConfig.ts,156,0,"code-quality rule, not a security issue"
+950399c5f2,missing-template-string-indicator,lib/startup/validateConfig.ts,156,0,"code-quality rule, not a security issue"
+840643e3b2,missing-template-string-indicator,lib/startup/validateConfig.ts,156,0,"code-quality rule, not a security issue"
+69b7b550f1,detect-non-literal-regexp,lib/utils.ts,142,0,not exploitable in context
+77813b397c,eval-detected,routes/captcha.ts,22,0,not exploitable in context
+9acfb5efd8,missing-template-string-indicator,routes/chat.ts,219,0,"code-quality rule, not a security issue"
+74ae1d21a5,missing-template-string-indicator,routes/chat.ts,219,0,"code-quality rule, not a security issue"
+b8e8c8818e,missing-template-string-indicator,routes/chat.ts,219,0,"code-quality rule, not a security issue"
+f089f0f1fd,missing-template-string-indicator,routes/chat.ts,219,0,"code-quality rule, not a security issue"
+c65860e7e1,missing-template-string-indicator,routes/chat.ts,219,0,"code-quality rule, not a security issue"
+8c4ff9c7a0,missing-template-string-indicator,routes/chat.ts,229,0,"code-quality rule, not a security issue"
+5b1626d391,missing-template-string-indicator,routes/chat.ts,229,0,"code-quality rule, not a security issue"
+0453d9e6fb,missing-template-string-indicator,routes/chat.ts,229,0,"code-quality rule, not a security issue"
+c0ec8fee2b,missing-template-string-indicator,routes/chat.ts,230,0,"code-quality rule, not a security issue"
+f10f20b7a0,missing-template-string-indicator,routes/chat.ts,230,0,"code-quality rule, not a security issue"
+0d4e71dffb,missing-template-string-indicator,routes/chat.ts,231,0,"code-quality rule, not a security issue"
+c18e0a9891,missing-template-string-indicator,routes/chat.ts,232,0,"code-quality rule, not a security issue"
+afa559e945,missing-template-string-indicator,routes/chat.ts,232,0,"code-quality rule, not a security issue"
+b1e715b4ce,missing-template-string-indicator,routes/chat.ts,242,0,"code-quality rule, not a security issue"
+ee8c911608,missing-template-string-indicator,routes/chat.ts,242,0,"code-quality rule, not a security issue"
+011d094735,missing-template-string-indicator,routes/chat.ts,242,0,"code-quality rule, not a security issue"
+bfc24a71ba,missing-template-string-indicator,routes/chat.ts,242,0,"code-quality rule, not a security issue"
+0ee098eb3c,missing-template-string-indicator,routes/chat.ts,269,0,"code-quality rule, not a security issue"
+dae905ae5c,missing-template-string-indicator,routes/chat.ts,269,0,"code-quality rule, not a security issue"
+992294d3d8,remote-property-injection,routes/currentUser.ts,31,0,not exploitable in context
+47caadacc7,express-res-sendfile,routes/fileServer.ts,32,1,ftp file server bypassable via poison null byte
+748e773b9f,express-res-sendfile,routes/keyServer.ts,14,0,not exploitable in context
+9e049cf4d0,express-res-sendfile,routes/logfileServer.ts,14,0,not exploitable in context
+e203667918,sequelize-raw-query,routes/login.ts,34,1,SQL injection in login query
+428f1111fe,express-sequelize-injection,routes/login.ts,34,1,SQL injection in login query
+9032578eff,tainted-sql-string,routes/login.ts,34,1,SQL injection in login query
+b18d2d7816,express-res-sendfile,routes/quarantineServer.ts,14,0,not exploitable in context
+8b793303d6,unknown-value-in-redirect,routes/redirect.ts,18,1,"open redirect, allowlist check bypassable"
+58ce831d19,express-open-redirect,routes/redirect.ts,18,1,"open redirect, allowlist check bypassable"
+851e270716,sequelize-raw-query,routes/search.ts,23,1,SQL injection in product search
+f07ad561a2,express-sequelize-injection,routes/search.ts,23,1,SQL injection in product search
+f3d8ed777a,tainted-sql-string,routes/search.ts,23,1,SQL injection in product search
+ca8eb46fee,eval-detected,routes/userProfile.ts,65,1,eval of user-controlled username (SSTI / RCE)
+a9a1bd2f8f,code-string-concat,routes/userProfile.ts,65,1,eval of user-controlled username (SSTI / RCE)
+07aa133c02,html-in-template-string,routes/verify.ts,227,0,not exploitable in context
+9d60a35df5,unknown-value-with-script-tag,routes/videoHandler.ts,71,1,subtitle content injected into script tag (XSS)
+2dca76e7ce,unsafe-formatstring,server.ts,158,0,not exploitable in context
+f30baec984,express-check-directory-listing,server.ts,271,,/infrastructure listing; unclear if intended exposure
+d061fcb26b,express-check-directory-listing,server.ts,292,1,/ftp directory listing exposes sensitive files
+ec33dc5a6c,express-check-directory-listing,server.ts,296,0,not exploitable in context
+64638b3d19,express-check-directory-listing,server.ts,300,1,/encryptionkeys directory listing exposes key material
+fb0865d370,express-check-directory-listing,server.ts,304,1,/support/logs directory listing exposes access logs
